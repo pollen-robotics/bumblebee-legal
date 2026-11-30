@@ -42,7 +42,7 @@ Your data is never sold or used for advertising.
 - **Conversation context** (the messages of a support thread and their images, kept so Bumblebee can follow the conversation): kept **in memory only** on a server operated by Pollen Robotics in France, never written to disk, and **deleted automatically at most 30 days after the conversation started** (or earlier, when the server restarts).
 - **Opt-out list** (Discord user IDs of people who opted out): kept until you opt back in.
 - **Documentation summaries** (see "Why"): kept in the team's private channel until the documentation is fixed or the summary is rejected, and deleted when they are no longer needed.
-- **Technical logs**: contain no message text, only metadata such as timestamps and processing costs.
+- **Technical logs and statistics**: contain no message text and no user ID, only metadata such as timestamps, how threads ended and processing costs.
 
 Messages posted on Discord stay on Discord until you or the moderators delete them.
 
