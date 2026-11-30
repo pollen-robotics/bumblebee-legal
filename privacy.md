@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Bumblebee Privacy Policy
 
-*Last updated: 24 November 2026*
+*Last updated: 30 November 2026*
 
 Bumblebee is an AI support assistant (a Discord bot) operated by Pollen Robotics on the Pollen Robotics Discord server. This policy explains what data Bumblebee processes, why, and what you can do about it.
 
@@ -22,13 +22,13 @@ Bumblebee only processes:
 - messages posted in the threads it answers in,
 - messages that mention it.
 
-For these messages it uses your Discord user ID, your display name, the text of your message and the file names of any attachments (not their contents).
+For these messages it uses your Discord user ID, your display name, the text of your message, the file names of any attachments, and the **images** you attach (a screenshot of an error, a photo of your robot or a part), so that Bumblebee can see the problem. Other attachments are not opened. Please avoid posting images that show personal information, such as a shipping label, a document or someone's face.
 
 Discord delivers to the bot other messages from channels it can see. Bumblebee discards them immediately: they are never stored, logged or sent anywhere. Bumblebee does not read direct messages, does not track you across servers and does not build profiles.
 
 ## Why
 
-Only to answer your support questions. The legal basis is Pollen Robotics' legitimate interest in providing support to its community (GDPR art. 6(1)(f)).
+To answer your support questions, and to improve the documentation: when a support thread ends, Bumblebee may write a short summary of what the documentation lacked, **without your name or any personal information**, in a private channel of the Pollen team, with a link to the thread. The legal basis is Pollen Robotics' legitimate interest in providing support to its community and improving its documentation (GDPR art. 6(1)(f)).
 
 ## Who your data is shared with
 
@@ -39,8 +39,9 @@ Your data is never sold or used for advertising.
 
 ## How long it is kept
 
-- **Conversation context** (the messages of a support thread, kept so Bumblebee can follow the conversation): kept **in memory only** on a server operated by Pollen Robotics in France, never written to disk, and **deleted automatically at most 30 days after the conversation started** (or earlier, when the server restarts).
+- **Conversation context** (the messages of a support thread and their images, kept so Bumblebee can follow the conversation): kept **in memory only** on a server operated by Pollen Robotics in France, never written to disk, and **deleted automatically at most 30 days after the conversation started** (or earlier, when the server restarts).
 - **Opt-out list** (Discord user IDs of people who opted out): kept until you opt back in.
+- **Documentation summaries** (see "Why"): kept in the team's private channel until the documentation is fixed or the summary is rejected, and deleted when they are no longer needed.
 - **Technical logs**: contain no message text, only metadata such as timestamps and processing costs.
 
 Messages posted on Discord stay on Discord until you or the moderators delete them.
