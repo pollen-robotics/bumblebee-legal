@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Bumblebee Privacy Policy
 
-*Last updated: 30 November 2026*
+*Last updated: 17 December 2026*
 
 Bumblebee is an AI support assistant (a Discord bot) operated by Pollen Robotics on the Pollen Robotics Discord server. This policy explains what data Bumblebee processes, why, and what you can do about it.
 
@@ -24,6 +24,8 @@ Bumblebee only processes:
 
 For these messages it uses your Discord user ID, your display name, the text of your message, the file names of any attachments, and the **images** you attach (a screenshot of an error, a photo of your robot or a part), so that Bumblebee can see the problem. Other attachments are not opened. Please avoid posting images that show personal information, such as a shipping label, a document or someone's face.
 
+**Microduck app reports.** The Microduck app's *Get help → Send a report* sends a report about your duck to Pollen Robotics and gives you a short ID (such as `MD-7K3Q9X`). If you post that ID in a support thread you opened, Bumblebee reads that report so it can help you: what you wrote in it, your duck's health, software, settings and recent logs. Before Bumblebee sees it, your duck's serial number, your Wi-Fi network's name and any network address are masked, so that an answer in the public thread can't repeat them. Bumblebee only reads a report whose ID the thread's author posted, never one posted by someone else. What the report itself contains, and how Pollen Robotics keeps it, is described in section XI of Pollen Robotics' [personal data protection charter](https://pollen-robotics.com/personal-data-protection-charter/).
+
 Discord delivers to the bot other messages from channels it can see. Bumblebee discards them immediately: they are never stored, logged or sent anywhere. Bumblebee does not read direct messages, does not track you across servers and does not build profiles.
 
 ## Why
@@ -32,14 +34,14 @@ To answer your support questions, and to improve the documentation: when a suppo
 
 ## Who your data is shared with
 
-- **Anthropic, PBC** (the Claude API) receives the messages listed above to generate Bumblebee's answers. Anthropic processes this data as a service provider under its commercial terms, which do not allow it to train its models on this data. See [Anthropic's Privacy Policy](https://www.anthropic.com/legal/privacy).
+- **Anthropic, PBC** (the Claude API) receives the messages listed above, and the masked app reports you share, to generate Bumblebee's answers. Anthropic processes this data as a service provider under its commercial terms, which do not allow it to train its models on this data. See [Anthropic's Privacy Policy](https://www.anthropic.com/legal/privacy).
 - **Discord** hosts the messages themselves, under [Discord's Privacy Policy](https://discord.com/privacy). Bumblebee's answers are ordinary Discord messages.
 
 Your data is never sold or used for advertising.
 
 ## How long it is kept
 
-- **Conversation context** (the messages of a support thread and their images, kept so Bumblebee can follow the conversation): kept **in memory only** on a server operated by Pollen Robotics in France, never written to disk, and **deleted automatically at most 30 days after the conversation started** (or earlier, when the server restarts).
+- **Conversation context** (the messages of a support thread, their images and the app reports shared in it, kept so Bumblebee can follow the conversation): kept **in memory only** on a server operated by Pollen Robotics in France, never written to disk, and **deleted automatically at most 30 days after the conversation started** (or earlier, when the server restarts).
 - **Opt-out list** (Discord user IDs of people who opted out): kept until you opt back in.
 - **Documentation summaries** (see "Why"): kept in the team's private channel until the documentation is fixed or the summary is rejected, and deleted when they are no longer needed.
 - **Technical logs and statistics**: contain no message text and no user ID, only metadata such as timestamps, how threads ended and processing costs.
