@@ -16,7 +16,7 @@ Contact: [contact@pollen-robotics.com](mailto:contact@pollen-robotics.com)
 
 ## What data Bumblebee processes
 
-Bumblebee only processes:
+The only messages Bumblebee processes are:
 
 - messages posted in the support channels where it operates,
 - messages posted in the threads it answers in,
@@ -27,11 +27,15 @@ For these messages it uses your Discord user ID, your display name, the text of 
 
 **Microduck app reports.** The Microduck app's *Get help → Send a report* sends a report about your duck to Pollen Robotics and gives you a short ID (such as `MD-7K3Q9X`). If you post that ID in a support thread you opened, Bumblebee reads that report so it can help you: what you wrote in it, your duck's health, software, settings and recent logs. Before Bumblebee sees it, your duck's serial number, your Wi-Fi network's name and any network address are masked, so that an answer in the public thread can't repeat them. Bumblebee only reads a report whose ID the thread's author posted, never one posted by someone else. What the report itself contains, and how Pollen Robotics keeps it, is described in section XI of Pollen Robotics' [personal data protection charter](https://pollen-robotics.com/personal-data-protection-charter/).
 
+**Reachy Mini maker badges.** Once a day, Bumblebee reads the public list of Reachy Mini apps on Hugging Face. If an app's README declares a maker's Discord user ID, Bumblebee uses that ID, the maker's Hugging Face username and the app's number of likes to give the matching badge role (Bronze, Silver or Gold) on this server. The role is visible to everyone on the server. This does not use your messages, and none of it is sent to Anthropic. If someone declared your Discord ID without your agreement, contact us and we will remove the badge.
+
 Discord delivers to the bot other messages from channels it can see, including the rest of those discussion channels. Bumblebee discards them immediately, on Pollen Robotics' own server: they are never stored, logged or sent anywhere. Bumblebee does not read direct messages, does not track you across servers and does not build profiles.
 
 ## Why
 
 To answer your support questions, and to improve the documentation: when a support thread ends, Bumblebee may write a short summary of what the documentation lacked, **without your name or any personal information**, in a private channel of the Pollen team, with a link to the thread. The legal basis is Pollen Robotics' legitimate interest in providing support to its community and improving its documentation (GDPR art. 6(1)(f)).
+
+For maker badges: to recognise the people who build Reachy Mini apps, based on the same legitimate interest in supporting our community.
 
 ## Who your data is shared with
 
@@ -45,6 +49,7 @@ Your data is never sold or used for advertising.
 - **Conversation context** (the messages of a support thread, their images and the app reports shared in it, kept so Bumblebee can follow the conversation): kept **in memory only** on a server operated by Pollen Robotics in France, never written to disk, and **deleted automatically at most 30 days after the conversation started** (or earlier, when the server restarts).
 - **Opt-out list** (Discord user IDs of people who opted out): kept until you opt back in.
 - **Documentation summaries** (see "Why"): kept in the team's private channel until the documentation is fixed or the summary is rejected, and deleted when they are no longer needed.
+- **Maker badges** (Discord user ID, Hugging Face username, badge level): kept on a server operated by Pollen Robotics in France while the ID is declared in an app's README, then deleted at the next daily check. The Discord role stays until you ask us to remove it.
 - **Technical logs and statistics**: contain no message text and no user ID, only metadata such as timestamps, how threads ended and processing costs.
 
 Messages posted on Discord stay on Discord until you or the moderators delete them.
@@ -53,6 +58,7 @@ Messages posted on Discord stay on Discord until you or the moderators delete th
 
 - **Opt out at any time:** use the `/optout` command on the server. From then on Bumblebee ignores your messages entirely: they are not processed, stored or sent to Anthropic. Use `/optin` to undo it.
 - **Or simply don't** post in the support channels, mention Bumblebee, or write about an order in the discussion channels.
+- **Maker badges:** remove your Discord ID from the README and Bumblebee stops using it. To have the role removed too, email us or ask a moderator. If you use `/optout`, Bumblebee gives you no badge and deletes its badge record about you.
 - Under the GDPR you can request **access to, correction or deletion of** your data, or object to its processing, by emailing [contact@pollen-robotics.com](mailto:contact@pollen-robotics.com) with your Discord username. We answer within 30 days.
 - You can also lodge a complaint with the French data protection authority, the [CNIL](https://www.cnil.fr).
 
