@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Bumblebee Privacy Policy
 
-*Last updated: 17 December 2026*
+*Last updated: 22 December 2026*
 
 Bumblebee is an AI support assistant (a Discord bot) operated by Pollen Robotics on the Pollen Robotics Discord server. This policy explains what data Bumblebee processes, why, and what you can do about it.
 
@@ -20,13 +20,14 @@ Bumblebee only processes:
 
 - messages posted in the support channels where it operates,
 - messages posted in the threads it answers in,
-- messages that mention it.
+- messages that mention it, in those channels and threads,
+- in some of the server's discussion channels (such as the general chat), messages that contain words about an order (such as "order", "shipping" or "refund"), and replies to Bumblebee's own answers there, so that it can answer people asking about their order.
 
 For these messages it uses your Discord user ID, your display name, the text of your message, the file names of any attachments, and the **images** you attach (a screenshot of an error, a photo of your robot or a part), so that Bumblebee can see the problem. Other attachments are not opened. Please avoid posting images that show personal information, such as a shipping label, a document or someone's face.
 
 **Microduck app reports.** The Microduck app's *Get help → Send a report* sends a report about your duck to Pollen Robotics and gives you a short ID (such as `MD-7K3Q9X`). If you post that ID in a support thread you opened, Bumblebee reads that report so it can help you: what you wrote in it, your duck's health, software, settings and recent logs. Before Bumblebee sees it, your duck's serial number, your Wi-Fi network's name and any network address are masked, so that an answer in the public thread can't repeat them. Bumblebee only reads a report whose ID the thread's author posted, never one posted by someone else. What the report itself contains, and how Pollen Robotics keeps it, is described in section XI of Pollen Robotics' [personal data protection charter](https://pollen-robotics.com/personal-data-protection-charter/).
 
-Discord delivers to the bot other messages from channels it can see. Bumblebee discards them immediately: they are never stored, logged or sent anywhere. Bumblebee does not read direct messages, does not track you across servers and does not build profiles.
+Discord delivers to the bot other messages from channels it can see, including the rest of those discussion channels. Bumblebee discards them immediately, on Pollen Robotics' own server: they are never stored, logged or sent anywhere. Bumblebee does not read direct messages, does not track you across servers and does not build profiles.
 
 ## Why
 
@@ -51,7 +52,7 @@ Messages posted on Discord stay on Discord until you or the moderators delete th
 ## Your choices and rights
 
 - **Opt out at any time:** use the `/optout` command on the server. From then on Bumblebee ignores your messages entirely: they are not processed, stored or sent to Anthropic. Use `/optin` to undo it.
-- **Or simply don't** post in the support channels or mention Bumblebee.
+- **Or simply don't** post in the support channels, mention Bumblebee, or write about an order in the discussion channels.
 - Under the GDPR you can request **access to, correction or deletion of** your data, or object to its processing, by emailing [contact@pollen-robotics.com](mailto:contact@pollen-robotics.com) with your Discord username. We answer within 30 days.
 - You can also lodge a complaint with the French data protection authority, the [CNIL](https://www.cnil.fr).
 
