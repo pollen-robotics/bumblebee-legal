@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Bumblebee Privacy Policy
 
-*Last updated: 22 December 2026*
+*Last updated: 23 December 2026*
 
 Bumblebee is an AI support assistant (a Discord bot) operated by Pollen Robotics on the Pollen Robotics Discord server. This policy explains what data Bumblebee processes, why, and what you can do about it.
 
