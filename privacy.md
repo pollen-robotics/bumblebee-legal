@@ -48,6 +48,7 @@ Your data is never sold or used for advertising.
 ## How long it is kept
 
 - **Conversation context** (the messages of a support thread, their images and the app reports shared in it, kept so Bumblebee can follow the conversation): kept **in memory only** on a server operated by Pollen Robotics and hosted by Amazon Web Services in Sweden (European Union), never written to disk, and **deleted automatically at most 30 days after the conversation started** (or earlier, when the server restarts).
+- **Thread records** (the Discord user ID of the person who opened a support thread, the thread's state, and the IDs of app reports shared in it, so that Bumblebee knows whom it is helping): deleted 90 days after Bumblebee's last activity in the thread. They contain no message text.
 - **Opt-out list** (Discord user IDs of people who opted out): kept until you opt back in.
 - **Documentation summaries** (see "Why"): kept in the team's private channel until the documentation is fixed or the summary is rejected, and deleted when they are no longer needed.
 - **Maker badges** (Discord user ID, Hugging Face username, badge level): kept on a server operated by Pollen Robotics and hosted by Amazon Web Services in Sweden (European Union) while the ID is declared in an app's README, then deleted at the next daily check. The Discord role stays until you ask us to remove it.
