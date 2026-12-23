@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Bumblebee Privacy Policy
 
-*Last updated: 22 December 2026*
+*Last updated: 23 December 2026*
 
 Bumblebee is an AI support assistant (a Discord bot) operated by Pollen Robotics on the Pollen Robotics Discord server. This policy explains what data Bumblebee processes, why, and what you can do about it.
 
@@ -29,7 +29,7 @@ For these messages it uses your Discord user ID, your display name, the text of 
 
 **Reachy Mini maker badges.** Once a day, Bumblebee reads the public list of Reachy Mini apps on Hugging Face. If an app's README declares a maker's Discord user ID, Bumblebee uses that ID, the maker's Hugging Face username and the app's number of likes to give the matching badge role (Bronze, Silver or Gold) on this server. The role is visible to everyone on the server. This does not use your messages, and none of it is sent to Anthropic. If someone declared your Discord ID without your agreement, contact us and we will remove the badge.
 
-Discord delivers to the bot other messages from channels it can see, including the rest of those discussion channels. Bumblebee discards them immediately, on Pollen Robotics' own server: they are never stored, logged or sent anywhere. Bumblebee does not read direct messages, does not track you across servers and does not build profiles.
+Discord delivers to the bot other messages from channels it can see, including the rest of those discussion channels. Bumblebee discards them immediately, on the server it runs on: they are never stored, logged or sent anywhere. Bumblebee does not read direct messages, does not track you across servers and does not build profiles.
 
 ## Why
 
@@ -40,16 +40,17 @@ For maker badges: to recognise the people who build Reachy Mini apps, based on t
 ## Who your data is shared with
 
 - **Anthropic, PBC** (the Claude API) receives the messages listed above, and the masked app reports you share, to generate Bumblebee's answers. Anthropic processes this data as a service provider under its commercial terms, which do not allow it to train its models on this data. See [Anthropic's Privacy Policy](https://www.anthropic.com/legal/privacy).
+- **Amazon Web Services** (AWS) hosts the server Bumblebee runs on, in its Stockholm region (Sweden, European Union). It processes data only on Pollen Robotics' behalf, as a service provider. See [AWS's Privacy Notice](https://aws.amazon.com/privacy/).
 - **Discord** hosts the messages themselves, under [Discord's Privacy Policy](https://discord.com/privacy). Bumblebee's answers are ordinary Discord messages.
 
 Your data is never sold or used for advertising.
 
 ## How long it is kept
 
-- **Conversation context** (the messages of a support thread, their images and the app reports shared in it, kept so Bumblebee can follow the conversation): kept **in memory only** on a server operated by Pollen Robotics in France, never written to disk, and **deleted automatically at most 30 days after the conversation started** (or earlier, when the server restarts).
+- **Conversation context** (the messages of a support thread, their images and the app reports shared in it, kept so Bumblebee can follow the conversation): kept **in memory only** on a server operated by Pollen Robotics and hosted by Amazon Web Services in Sweden (European Union), never written to disk, and **deleted automatically at most 30 days after the conversation started** (or earlier, when the server restarts).
 - **Opt-out list** (Discord user IDs of people who opted out): kept until you opt back in.
 - **Documentation summaries** (see "Why"): kept in the team's private channel until the documentation is fixed or the summary is rejected, and deleted when they are no longer needed.
-- **Maker badges** (Discord user ID, Hugging Face username, badge level): kept on a server operated by Pollen Robotics in France while the ID is declared in an app's README, then deleted at the next daily check. The Discord role stays until you ask us to remove it.
+- **Maker badges** (Discord user ID, Hugging Face username, badge level): kept on a server operated by Pollen Robotics and hosted by Amazon Web Services in Sweden (European Union) while the ID is declared in an app's README, then deleted at the next daily check. The Discord role stays until you ask us to remove it.
 - **Technical logs and statistics**: contain no message text and no user ID, only metadata such as timestamps, how threads ended and processing costs.
 
 Messages posted on Discord stay on Discord until you or the moderators delete them.
